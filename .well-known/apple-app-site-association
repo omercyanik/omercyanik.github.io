@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["YX63FU9CUA.com.omercyanik.fal"],
+        "components": [{"/": "/uyum-invite/"}]
+      }
+    ]
+  }
+}
